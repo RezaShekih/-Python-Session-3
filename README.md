@@ -78,7 +78,7 @@ To finish entering students, type `end` as the student name.
 
 | English | فارسی |
 |---|---|
-| Practicing Python programming fundamentals, working with strings and functions, validating user inputs, and implementing a simple student grading system as a university project. | تمرین مفاهیم پایه برنامه‌نویسی پایتون، کار با رشته‌ها و توابع، اعتبارسنجی ورودی کاربر و پیاده‌سازی یک سیستم ساده نمره‌دهی دانشجویان به‌عنوان پروژه دانشگاهی. |
+| Practicing Python programming fundamentals, working with strings and functions, validating user inputs, and implementing a simple student grading system as a university project. | تمرین مفاهیم پایه برنامه‌نویسی پایتون، کار با رشته‌ها و توابع، اعتبارسنجی ورودی کاربر به‌ عنوان پروژه دانشگاهی. |
 
 ---
 
