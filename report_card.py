@@ -47,7 +47,7 @@ def main():
     report = ""
 
     while True:
-        name = input("Student name:").strip()
+        name = input("Student name or End:").strip()
         if name.lower() == "end":
             break
         if not is_valid_name(name):
